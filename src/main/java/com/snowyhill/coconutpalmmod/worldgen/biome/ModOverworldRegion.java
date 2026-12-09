@@ -86,13 +86,20 @@ public class ModOverworldRegion extends Region {
                                                     ModBiomes.TROPICAL_BEACH
                                             )
                             );
+//                    // Tropical Archipelago: バニラの暖かい海の条件をそのまま利用
+//                    RegionUtils.getVanillaParameterPoints(Biomes.WARM_OCEAN)
+//                            .forEach(point -> builder.replaceBiome(
+//                                    point,
+//                                    ModBiomes.TROPICAL_ARCHIPELAGO
+//                            ));
                 }
         );
-
-
         // =====================================================
         // Coconut Palm Forest
         // =====================================================
+
+
+
 
         VanillaParameterOverlayBuilder forestBuilder =
                 new VanillaParameterOverlayBuilder();
@@ -130,9 +137,7 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Weirdness.LOW_SLICE_VARIANT_ASCENDING
                 )
                 // 地表バイオーム
-                .depth(
-                        ParameterUtils.Depth.SURFACE
-                )
+                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
                 .build()
 
                 .forEach(

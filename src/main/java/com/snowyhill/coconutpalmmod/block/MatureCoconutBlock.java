@@ -2,6 +2,7 @@ package com.snowyhill.coconutpalmmod.block;
 
 import com.snowyhill.coconutpalmmod.registry.ModItems;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.projectile.Projectile;
@@ -70,4 +71,16 @@ public class MatureCoconutBlock extends BushBlock {
         }
         super.onProjectileHit(level, state, hit, projectile);
     }
+
+
+    @Override
+    public int getFlammability(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+        return 30;
+    }
+
+    @Override
+    public int getFireSpreadSpeed(BlockState state, BlockGetter level, BlockPos pos, Direction direction) {
+        return 60;
+    }
+
 }

@@ -83,6 +83,9 @@ public class ModFeatures {
             HIBISCUS_ORANGE_BUSH_KEY =
             registerKey("hibiscus_orange_bush");
 
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ARCHIPELAGO_TERRAIN_KEY =
+            registerKey("archipelago_terrain");
+
     public static final ResourceKey<ConfiguredFeature<?, ?>> SHALLOW_WATER_KEY =
             ResourceKey.create(
                     Registries.CONFIGURED_FEATURE,
@@ -343,6 +346,9 @@ public class ModFeatures {
                         .ignoreVines()
                         .build()
         );
+
+//        FeatureUtils.register(context, ARCHIPELAGO_TERRAIN_KEY,
+//                ModFeatureTypes.ARCHIPELAGO_TERRAIN.get());
 
         FeatureUtils.register(
                 context,

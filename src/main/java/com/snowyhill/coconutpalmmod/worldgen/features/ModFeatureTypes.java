@@ -30,6 +30,10 @@ public class ModFeatureTypes {
             );
 
 
+//    public static final RegistryObject<Feature<NoneFeatureConfiguration>> ARCHIPELAGO_TERRAIN =
+//            FEATURES.register("archipelago_terrain",
+//                    () -> new ArchipelagoTerrainFeature(NoneFeatureConfiguration.CODEC));
+
     public static void register(IEventBus eventBus) {
 
         FEATURES.register(eventBus);

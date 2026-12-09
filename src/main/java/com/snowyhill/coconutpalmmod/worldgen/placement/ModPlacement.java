@@ -24,6 +24,9 @@ import net.minecraft.core.BlockPos;
 
 public class ModPlacement {
 
+   // public static final ResourceKey<PlacedFeature> ARCHIPELAGO_TERRAIN =
+   //         createKey("archipelago_terrain");
+
     public static final ResourceKey<PlacedFeature> COCONUT_PALM_TREE =
             createKey("coconut_palm_tree");
 
@@ -55,6 +58,12 @@ public class ModPlacement {
                 context.lookup(Registries.CONFIGURED_FEATURE);
 
 
+        // Decoration origin = chunk corner. No random offset or biome filter:
+        // the Feature checks each column itself, including biome edges.
+        //PlacementUtils.register(context, ARCHIPELAGO_TERRAIN,
+                //configuredFeatures.getOrThrow(ModFeatures.ARCHIPELAGO_TERRAIN_KEY),
+                //List.of());
+
         // 木の配置情報を設定
         List<PlacementModifier> coconutPlacements = new java.util.ArrayList<>(
                 VegetationPlacements.treePlacement(
@@ -81,7 +90,7 @@ public class ModPlacement {
                                 new BlockPos(0, -1, 0),
                                 Blocks.GRASS_BLOCK)),
                 // ★寒冷バイオーム隣接時は生成しない
-             //   BeachGrassPatchPlacement.of(0),
+                //   BeachGrassPatchPlacement.of(0),
                 BiomeFilter.biome()
         );
 

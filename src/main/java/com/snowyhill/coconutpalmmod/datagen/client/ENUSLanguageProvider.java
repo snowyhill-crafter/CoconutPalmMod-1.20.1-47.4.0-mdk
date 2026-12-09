@@ -68,7 +68,7 @@ public class ENUSLanguageProvider extends LanguageProvider {
         addEntityType(ModEntities.MOD_CHEST_BOAT, "Boat with Chest");
         add("biome.coconutpalmmod.tropical_beach", "Tropical Beach");
         add("biome.coconutpalmmod.coconut_palm_forest", "Coconut Palm Forest");
-        add("creativetabs.Mod_tab", "coconutpalmmod");
+        add("creativetabs." + CoconutPalmMod.MOD_ID, "CoconutPalmMod");
         
 
     }

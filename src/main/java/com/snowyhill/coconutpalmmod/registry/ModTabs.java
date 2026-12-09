@@ -18,7 +18,7 @@ public class ModTabs {
     //レジストリにタブを追加
     public static final RegistryObject<CreativeModeTab> COCONUTPALMMOD_TAB = TABS.register("coconutpalmmod_tab",
             () -> CreativeModeTab.builder()
-                    .title(Component.translatable("creativetabs.Mod_tab"))
+                    .title(Component.translatable("creativetabs." + CoconutPalmMod.MOD_ID))
                     .icon(ModItems.MATURE_COCONUT.get()::getDefaultInstance)
                     .displayItems(((pParameters, pOutput) -> {
 

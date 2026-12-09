@@ -16,6 +16,10 @@ import net.minecraft.world.level.levelgen.GenerationStep;
 
 public class ModBiomes {
 
+//    public static final ResourceKey<Biome> TROPICAL_ARCHIPELAGO =
+//            ResourceKey.create(Registries.BIOME,
+//                    new ResourceLocation(CoconutPalmMod.MOD_ID, "tropical_archipelago"));
+
     public static final ResourceKey<Biome> TROPICAL_BEACH =
             ResourceKey.create(
                     Registries.BIOME,
@@ -36,6 +40,7 @@ public class ModBiomes {
 
 
     public static void bootstrap(BootstapContext<Biome> context) {
+        //context.register(TROPICAL_ARCHIPELAGO, TropicalArchipelago(context));
 
         context.register(
                 TROPICAL_BEACH,
@@ -323,4 +328,27 @@ public class ModBiomes {
 
                 .build();
     }
+//    // 地形試作：植生・構造物は次の段階で追加する。
+//    private static Biome TropicalArchipelago(BootstapContext<Biome> context) {
+//        MobSpawnSettings.Builder spawns = new MobSpawnSettings.Builder();
+//        BiomeDefaultFeatures.commonSpawns(spawns);
+//        spawns.addSpawn(MobCategory.WATER_AMBIENT,
+//                new MobSpawnSettings.SpawnerData(EntityType.TROPICAL_FISH, 25, 8, 8));
+//        BiomeGenerationSettings.Builder generation = new BiomeGenerationSettings.Builder(
+//                context.lookup(Registries.PLACED_FEATURE),
+//                context.lookup(Registries.CONFIGURED_CARVER));
+//        globalOverworldGeneration(generation);
+//        BiomeDefaultFeatures.addDefaultOres(generation);
+//        generation.addFeature(GenerationStep.Decoration.LOCAL_MODIFICATIONS,
+//                ModPlacement.ARCHIPELAGO_TERRAIN);
+//        return new Biome.BiomeBuilder()
+//                .hasPrecipitation(true).temperature(1.0F).downfall(0.95F)
+//                .generationSettings(generation.build()).mobSpawnSettings(spawns.build())
+//                .specialEffects(new BiomeSpecialEffects.Builder()
+//                        .waterColor(0x43D5EE).waterFogColor(0x168F9F)
+//                        .skyColor(0x7BA4FF).fogColor(0xC0D8FF)
+//                        .grassColorOverride(0x63A948).foliageColorOverride(0x59A33C)
+//                        .ambientMoodSound(AmbientMoodSettings.LEGACY_CAVE_SETTINGS).build())
+//                .build();
+//    }
 }

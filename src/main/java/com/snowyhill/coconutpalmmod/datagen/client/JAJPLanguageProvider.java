@@ -62,14 +62,14 @@ public class JAJPLanguageProvider extends LanguageProvider {
         addBlock(ModBlocks.FLOWERING_HIBISCUS_MAGENTA_LEAVES, "赤紫色のハイビスカスの葉");
         addBlock(ModBlocks.FLOWERING_HIBISCUS_PINK_LEAVES, "桃色のハイビスカスの葉");
         addBlock(ModBlocks.FLOWERING_HIBISCUS_ORANGE_LEAVES, "橙色のハイビスカスの葉");
-        addItem(ModItems.HIBISCUS_MAGENTA_FLOWER, "マゼンタのハイビスカスの花");
+        addItem(ModItems.HIBISCUS_MAGENTA_FLOWER, "赤紫色のハイビスカスの花");
         addItem(ModItems.HIBISCUS_PINK_FLOWER, "桃色のハイビスカスの花");
         addItem(ModItems.HIBISCUS_ORANGE_FLOWER, "橙色のハイビスカスの花");
 
         addEntityType(ModEntities.MOD_CHEST_BOAT, "チェスト付きのボート");
         add("biome.coconutpalmmod.tropical_beach", "南国の砂浜");
         add("biome.coconutpalmmod.coconut_palm_forest", "ココヤシの森");
-        add("creativetabs.Mod_tab", "ココヤシの木MOD");
+        add("creativetabs." + CoconutPalmMod.MOD_ID, "CoconutPalmMod");
 
 
     }
