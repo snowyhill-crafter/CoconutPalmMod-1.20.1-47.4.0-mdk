@@ -137,7 +137,10 @@ public class ModOverworldRegion extends Region {
                         ParameterUtils.Weirdness.LOW_SLICE_VARIANT_ASCENDING
                 )
                 // 地表バイオーム
-                .depth(Climate.Parameter.span(-1.0F, 0.0F))//バイオームの縦の重なり対策
+                .depth(
+                        ParameterUtils.Depth.SURFACE,
+                        ParameterUtils.Depth.FLOOR
+                )//バイオームの縦の重なり対策
                 .build()
 
                 .forEach(
