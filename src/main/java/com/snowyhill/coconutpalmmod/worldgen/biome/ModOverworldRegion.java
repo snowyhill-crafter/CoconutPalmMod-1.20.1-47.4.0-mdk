@@ -140,7 +140,7 @@ public class ModOverworldRegion extends Region {
                 .depth(
                         ParameterUtils.Depth.SURFACE,
                         ParameterUtils.Depth.FLOOR
-                )//バイオームの縦の重なり対策
+                )//バイオームの縦の重なり対策。「.depth(Climate.Parameter.span(-1.0F, 0.0F))」では上空がすべてココヤシになった。
                 .build()
 
                 .forEach(
